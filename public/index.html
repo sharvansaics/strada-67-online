@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Strada 67 · Circuit Racing</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/race.css">
+</head><body><main>
+<section id="launch"><div><h1>STRADA <em>67</em></h1>
+<h2>Graphics</h2><div class="modes" role="group" aria-label="Graphics quality">
+<button>Auto</button><button>Performance</button><button>High</button><button>4K</button></div>
+<p id="hint" aria-live="polite"></p>
+<button id="enter" class="primary">Enter garage →</button>
+<small>Solo · 2–6 player rooms · QR phone controller<br>Change graphics anytime in Settings.</small>
+<a href="/credits.txt" target="_blank" rel="noopener">Credits and licenses</a>
+<noscript>Enable JavaScript to race.</noscript></div></section>
+<canvas id="world" aria-label="Race view"></canvas>
+<section id="home" hidden></section><section id="hud" hidden></section><section id="touch" hidden></section>
+<dialog id="modal" aria-label="Race menu"></dialog>
+<div hidden id="message" role="status"><span id="load-step">Starting the race engine…</span> <a hidden id="retry" href="/">Reload game</a></div>
+</main><script type="module" src="/launch.js"></script></body></html>

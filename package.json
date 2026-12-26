@@ -1,0 +1,11 @@
+{
+  "name": "strada-67-online",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

@@ -1,0 +1,92 @@
+STRADA 67  /  VEHICLE CREDIT
+Alfa Romeo Stradale 1967 by Ipatov Kirill (https://sketchfab.com/nesya100)
+https://sketchfab.com/3d-models/alfa-romeo-stradale-1967-fbb6adc7a6e84c3db6969e1debcd364b
+Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+Adapted for this noncommercial game. Reoriented and rescaled, with runtime changes to materials, paint, lights, wheel pivots and shadows.
+
+ADDITIONAL VEHICLES  /  STRADA 67
+devel sixteen by amogusstrikesback2
+https://sketchfab.com/3d-models/devel-sixteen-b249c7607aa343b8bcf5ef97c2fc05d7
+Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+
+Ferrari 458 Italia | Detailed PBR Car Model by uliana
+https://skfb.ly/pRvIJ
+Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+
+Car Concept, model and textures by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH
+Based on Concept Car 004 by Unity Fan (CC0).
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+Original license plate and logos omitted. No affiliation or endorsement.
+
+Toy Car by Guido Odendahl (initial model) and Eric Chadwick (extensions and scene composition), 2020
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar
+CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+The display stand and cameras were removed.
+
+All four were rescaled, reoriented, simplified and regrouped for real-time racing.
+Materials, color, lights and wheel pivots adapted. Car handling is fictional.
+The Alfa Romeo model's noncommercial restriction still applies to this game.
+
+DRIVER  /  Original articulated racing driver and outfits created for Strada 67.
+
+SCENERY  /  POLY HAVEN
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/a/asphalt_02  /  Rob Tuytel
+https://polyhaven.com/a/forest_ground_06  /  Charlotte Baglioni
+https://polyhaven.com/a/rock_pitted_mossy  /  Dimitrios Savva and Rico Cilliers
+https://polyhaven.com/a/pine_bark  /  Dimitrios Savva
+https://polyhaven.com/a/fir_tree_01  /  Rob Tuytel and Rico Cilliers (twig photographs and alpha masks)
+https://polyhaven.com/a/rock_moss_set_01  /  Kless Gyzen
+https://polyhaven.com/a/fern_02  /  Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/tree_stump_01  /  Rob Tuytel
+https://polyhaven.com/a/dead_tree_trunk_02  /  Jenelle van Heerden and Rico Cilliers
+The live conifers are procedural meshes with photographic bark and foliage.
+
+Browser adaptation includes simplified geometry, compressed textures, custom paint and lighting.
+
+three
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+QR Code Generator for JavaScript
+Copyright (c) 2009 Kazuhiko Arase
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
