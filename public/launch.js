@@ -10,7 +10,7 @@ buttons.forEach((b,i)=>b.onclick=()=>choose(i));
 choose(0);
 try{choose(Math.max(0,buttons.findIndex((b,i)=>i<3&&b.textContent===localStorage.getItem('strada-display'))))}catch{}
 $('#enter').onclick=()=>{
- $('#launch').hidden=true;msg.hidden=false;
+ canvas.dataset.entered=String(performance.now());$('#launch').hidden=true;msg.hidden=false;
  const slow=setTimeout(()=>retry.hidden=false,10000);
  const stalled=setTimeout(()=>$('#load-step').textContent='Still loading. Check your connection or retry.',35000);
  function stop(){clearTimeout(slow);clearTimeout(stalled)}
